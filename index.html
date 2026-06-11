@@ -1,0 +1,333 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>6-sinf futbol jamoasi | Akademiya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home">
+        <span class="brand-mark">6</span>
+        <span>
+          <strong>6-sinf futbol jamoasi</strong>
+          <small>Yoshlar akademiyasi</small>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home">Bosh sahifa</a>
+        <a href="#taktika">Taktika</a>
+        <a href="#oyinchilar">Futbolchilar</a>
+        <a href="#statistika">Statistika</a>
+        <a href="#galereya">Galereya</a>
+        <a href="#yutuqlar">Yutuqlar</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">UEFA uslubidagi akademiya</span>
+        <h1>6-sinf futbol jamoasi<br /><span>Orzular stadioni</span></h1>
+        <p>13–14 yoshli o‘g‘il bolalardan iborat professional darajadagi jamoa. Taktika 4-3-3 asosida, tezlik va ijodkorlik ustuvor.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#taktika">Taktikani ko‘rish</a>
+          <a class="btn btn-secondary" href="#oyinchilar">O’yinchilar bilan tanishing</a>
+        </div>
+        <div class="hero-highlights">
+          <div><strong>11</strong><span>O‘yinchi</span></div>
+          <div><strong>4-3-3</strong><span>Taktika</span></div>
+          <div><strong>Premium</strong><span>Design</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="stadium-glow"></div>
+        <div class="stadium-card">
+          <div class="stadium-card__title">Jamoa rekordlari</div>
+          <ul>
+            <li>26 g‘alaba - o'tgan mavsum</li>
+            <li>42 gol - jami</li>
+            <li>7 ta kubok finali</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--full" id="taktika">
+      <div class="section-heading">
+        <h2>Taktika va maydon</h2>
+        <p>4-3-3 sxemasi bo‘yicha har bir futbolchi o‘z pozitsiyasida joylashgan va taktika aniq belgilanadi.</p>
+      </div>
+      <div class="pitch-panel reveal">
+        <div class="pitch">
+          <div class="pitch-zone pitch-zone--goalkeeper" data-player="GK: Elbek">
+            <button class="pitch-player" data-name="Elbek" data-number="1" data-position="GK" data-desc="Jamoaning asosiy darvozaboni. Tez refleks va ishonchli qo‘lqop bilan himoya qiladi.">Elbek</button>
+          </div>
+          <div class="pitch-zone pitch-zone--defense">
+            <button class="pitch-player" data-name="Rustam" data-number="3" data-position="LB" data-desc="Chidamli chap qanot himoyachisi. Tekshirish va kesib o‘tish ustasi.">Rustam</button>
+            <button class="pitch-player" data-name="Abubakr" data-number="4" data-position="CB" data-desc="Markaziy himoya. Havo zarbalarida va paslarni o‘qishda kuchli.">Abubakr</button>
+            <button class="pitch-player" data-name="Hikmatulla" data-number="5" data-position="CB" data-desc="Faqat himoya emas, balki to‘pni bosib o‘tish bilan ham mashhur.">Hikmatulla</button>
+            <button class="pitch-player" data-name="Laziz" data-number="2" data-position="RB" data-desc="O‘ng qanotdagi dinamik himoyachi. Sog‘lom raqobat va yuqori tezlik.">Laziz</button>
+          </div>
+          <div class="pitch-zone pitch-zone--midfield">
+            <button class="pitch-player" data-name="Davron" data-number="6" data-position="CM" data-desc="Markaziy yarim himoya. To‘pni tarqatish va maydonni nazorat qiladi.">Davron</button>
+            <button class="pitch-player" data-name="Asadbek" data-number="8" data-position="CM" data-desc="Jamoaning siljishi. Tajribali paslar va hissa qo‘shish.">Asadbek</button>
+            <button class="pitch-player" data-name="Muhammadali" data-number="10" data-position="CAM" data-desc="Ijodkor yarim himoya. Golga uzatish va zarba berish vazifasi bor.">Muhammadali</button>
+          </div>
+          <div class="pitch-zone pitch-zone--attack">
+            <button class="pitch-player" data-name="Saidjon" data-number="11" data-position="LW" data-desc="Chap qanot hujumchisi. Dribling va tezkor uzatish bilan raqibni o‘rab o‘tadi.">Saidjon</button>
+            <button class="pitch-player" data-name="Ibrohim" data-number="9" data-position="ST" data-desc="Burchakda turadigan hujumchi. Gol urish va bitta qarshi zarbaga javob.">Ibrohim</button>
+            <button class="pitch-player" data-name="Muhammadjon" data-number="7" data-position="RW" data-desc="O‘ng qanot tez yuruvchi. Kross va to‘pni markazga etkazish ustasi.">Muhammadjon</button>
+          </div>
+        </div>
+        <div class="pitch-details">
+          <div class="detail-card">
+            <h3 id="playerTitle">Pozitsiyani tanlang</h3>
+            <p id="playerText">O‘yinchiga bosib, u haqida ma’lumot oling.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="oyinchilar">
+      <div class="section-heading">
+        <h2>Futbolchilar</h2>
+        <p>Jamoaning 11 nafar iste’dodli o‘yinchisi. Har biri o‘z roli va mahoratiga ega.</p>
+      </div>
+      <div class="players-grid reveal">
+        <article class="player-card">
+          <div class="player-image player-image--gk"></div>
+          <div class="player-info">
+            <span class="player-role">Darvozabon</span>
+            <h3>Elbek</h3>
+            <p class="player-number">#1 • GK</p>
+            <p>Jamoaning ishonchli darvozaboni, tez reflekslari va jamoaviy ruhiyatga hissa qo‘shadi.</p>
+            <div class="skill-list">
+              <span>Refleks 94%</span><span>Positsiya 89%</span><span>Boshqaruv 86%</span>
+            </div>
+          </div>
+        </article>
+        <article class="player-card">
+          <div class="player-image player-image--def"></div>
+          <div class="player-info">
+            <span class="player-role">Chap himoya</span>
+            <h3>Rustam</h3>
+            <p class="player-number">#3 • LB</p>
+            <p>Chap qanotni tezlik va kesib o‘tish bilan himoya qiladi. Jamoa mukammal muhofazachisi.</p>
+            <div class="skill-list">
+              <span>Interv.' 88%</span><span>Chidamlilik 92%</span><span>Uzatilish 84%</span>
+            </div>
+          </div>
+        </article>
+        <article class="player-card">
+          <div class="player-image player-image--def"></div>
+          <div class="player-info">
+            <span class="player-role">Markaziy himoya</span>
+            <h3>Abubakr</h3>
+            <p class="player-number">#4 • CB</p>
+            <p>Markaziy himoyada kuchli havoda va texnik jihatdan ishonchli o‘yinchi.</p>
+            <div class="skill-list">
+              <span>Havo 91%</span><span>To‘pni ushlash 88%</span><span>Konsentr. 87%</span>
+            </div>
+          </div>
+        </article>
+        <article class="player-card">
+          <div class="player-image player-image--def"></div>
+          <div class="player-info">
+            <span class="player-role">Markaziy himoya</span>
+            <h3>Hikmatulla</h3>
+            <p class="player-number">#5 • CB</p>
+            <p>Jamoaning muhim himoya ustuni. Qarshi hujumlarni tez aniqlaydi va nazorat qiladi.</p>
+            <div class="skill-list">
+              <span>Qiyn. 90%</span><span>Pas 85%</span><span>Jism. 88%</span>
+            </div>
+          </div>
+        </article>
+        <article class="player-card">
+          <div class="player-image player-image--def"></div>
+          <div class="player-info">
+            <span class="player-role">O‘ng himoya</span>
+            <h3>Laziz</h3>
+            <p class="player-number">#2 • RB</p>
+            <p>O‘ng qanotda tez va qattiq himoyalanadi. Raqib hujumlarini yaxshi to‘sadi.</p>
+            <div class="skill-list">
+              <span>Faza 89%</span><span>Uz. 86%</span><span>Tezlik 90%</span>
+            </div>
+          </div>
+        </article>
+        <article class="player-card">
+          <div class="player-image player-image--mid"></div>
+          <div class="player-info">
+            <span class="player-role">Markaziy yarim himoya</span>
+            <h3>Davron</h3>
+            <p class="player-number">#6 • CM</p>
+            <p>Maydonni yopish va paslarni o‘tqazish bo‘yicha jamoaning muhim elemnti.</p>
+            <div class="skill-list">
+              <span>Kontrol 90%</span><span>Uz. 88%</span><span>Qaror 87%</span>
+            </div>
+          </div>
+        </article>
+        <article class="player-card">
+          <div class="player-image player-image--mid"></div>
+          <div class="player-info">
+            <span class="player-role">Markaziy yarim himoya</span>
+            <h3>Asadbek</h3>
+            <p class="player-number">#8 • CM</p>
+            <p>Haqiqiy maydon maestro. Hujumni boshlash va himoyaga yordam berish bilan mahoratli.</p>
+            <div class="skill-list">
+              <span>Qurish 89%</span><span>Pas 92%</span><span>Vaqt 88%</span>
+            </div>
+          </div>
+        </article>
+        <article class="player-card">
+          <div class="player-image player-image--mid"></div>
+          <div class="player-info">
+            <span class="player-role">Zaif himoya</span>
+            <h3>Muhammadali</h3>
+            <p class="player-number">#10 • CAM</p>
+            <p>Ijodkor yarim himoya. Golga uzatish va qarshi hujumni yo‘lga qo‘yishda muhim vazifada.</p>
+            <div class="skill-list">
+              <span>Ijod 93%</span><span>Uz. 90%</span><span>Gol 86%</span>
+            </div>
+          </div>
+        </article>
+        <article class="player-card">
+          <div class="player-image player-image--att"></div>
+          <div class="player-info">
+            <span class="player-role">Chap qanot</span>
+            <h3>Saidjon</h3>
+            <p class="player-number">#11 • LW</p>
+            <p>Chap qanotdan tezkor dribling va aniqlik bilan markazga uzatish bilan tanilgan.</p>
+            <div class="skill-list">
+              <span>Dribling 94%</span><span>Tezlik 91%</span><span>Uz. 88%</span>
+            </div>
+          </div>
+        </article>
+        <article class="player-card">
+          <div class="player-image player-image--att"></div>
+          <div class="player-info">
+            <span class="player-role">Hujumchi</span>
+            <h3>Ibrohim</h3>
+            <p class="player-number">#9 • ST</p>
+            <p>Markaziy hujumchi. Bo‘sh joydan gol urish va raqibni chalkashtirish bo‘yicha tajribali.</p>
+            <div class="skill-list">
+              <span>Gol 95%</span><span>Jism. 90%</span><span>Shtab 89%</span>
+            </div>
+          </div>
+        </article>
+        <article class="player-card">
+          <div class="player-image player-image--att"></div>
+          <div class="player-info">
+            <span class="player-role">O‘ng qanot</span>
+            <h3>Muhammadjon</h3>
+            <p class="player-number">#7 • RW</p>
+            <p>O‘ng qanotga tezlik olib keladi. Krosslardan gol qurishga yordam beradi.</p>
+            <div class="skill-list">
+              <span>Tezlik 92%</span><span>Kross 90%</span><span>Gol 87%</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--grid" id="statistika">
+      <div class="section-heading">
+        <h2>Statistika</h2>
+        <p>Jamoaning eng kuchli ko‘rsatkichlari va yetakchi o‘yinchilari.</p>
+      </div>
+      <div class="stats-grid reveal">
+        <article class="stat-card">
+          <span class="stat-number">42</span>
+          <span class="stat-label">Gollar</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-number">28</span>
+          <span class="stat-label">Assistlar</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-number">34</span>
+          <span class="stat-label">O‘yinlar</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-number">26</span>
+          <span class="stat-label">G‘alabalar</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-number">Ibrohim</span>
+          <span class="stat-label">Eng yaxshi to‘purar</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-number">Muhammadali</span>
+          <span class="stat-label">Eng yaxshi yarim himoyachi</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-number">Abubakr</span>
+          <span class="stat-label">Eng yaxshi himoyachi</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-number">Elbek</span>
+          <span class="stat-label">Eng yaxshi darvozabon</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="galereya">
+      <div class="section-heading">
+        <h2>Galereya</h2>
+        <p>Jamoaning mashg‘ulot, o‘yin va medallaridan zamonaviy fotosuratlar.</p>
+      </div>
+      <div class="gallery-grid reveal">
+        <button class="gallery-card" data-image="https://images.unsplash.com/photo-1517927033932-b3d18e6e56f3?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1517927033932-b3d18e6e56f3?auto=format&fit=crop&w=800&q=80" alt="Stadion shukhi" />
+        </button>
+        <button class="gallery-card" data-image="https://images.unsplash.com/photo-1505842465776-3d57dbb4961b?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1505842465776-3d57dbb4961b?auto=format&fit=crop&w=800&q=80" alt="Jamoa mashg‘uloti" />
+        </button>
+        <button class="gallery-card" data-image="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=800&q=80" alt="Futbol maydoni" />
+        </button>
+      </div>
+    </section>
+
+    <section class="section section--grid" id="yutuqlar">
+      <div class="section-heading">
+        <h2>Yutuqlar</h2>
+        <p>Jamoaning eng muhim yutuqlari, medallar va rekordlari.</p>
+      </div>
+      <div class="achievement-list reveal">
+        <article class="achievement-card">
+          <h3>Kubok</h3>
+          <p>O‘tgan mavsumdagi shahardagi yoshlar turnirida chempionlik kubogi.</p>
+        </article>
+        <article class="achievement-card">
+          <h3>Medallar</h3>
+          <p>11 nafar o‘yinchi ham jamoaviy muvaffaqiyat uchun zamonaviy uslubda taqdirlandi.</p>
+        </article>
+        <article class="achievement-card">
+          <h3>Sertifikat</h3>
+          <p>Akademiya tomonidan berilgan rasmiy sport mahorati sertifikati.</p>
+        </article>
+        <article class="achievement-card">
+          <h3>Rekord</h3>
+          <p>10 ta o‘yinda ketma-ket g‘alaba—jamoaning eng yuqori natijasi.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>6-sinf futbol jamoasi - Akademiya. Professional ruh, yosh iste’dod, haqiqiy g‘alaba.</p>
+    </footer>
+  </div>
+
+  <div class="modal" id="galleryModal">
+    <button class="modal-close" id="modalClose">×</button>
+    <img id="modalImage" src="" alt="Galereya rasmi" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
